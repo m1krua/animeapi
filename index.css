@@ -1,0 +1,58 @@
+* {
+    background-color: #99bddc;
+    margin: 0 auto;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+button {
+    background-color: rgb(104, 147, 184);
+    padding: 20px 30px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    margin: 40px;
+    font-size: 15px;
+}
+
+.anime {
+    width: 300px;
+    height: 530px;
+}
+
+
+.animes {
+    display: flex;
+    width: 1500px;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* border: 1px solid red; */
+}
+
+.anime img {
+    /* border-radius: 25px; */
+    width: 100%;
+    height: 430px;
+}
+
+.anime {
+    border-radius: 20px;
+    padding: 30px;
+    /* border: 1px solid green; */
+    background-color: #f2f9f8;
+}
+
+.anime h2,
+p {
+    background: none;
+}
+
+.anime h2 {
+    padding-top: 15px;
+    font-size: 28px;
+}
+
+.anime p {
+    font-size: 20px;
+    color: rgb(41, 105, 119);
+}
